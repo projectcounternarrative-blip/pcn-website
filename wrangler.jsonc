@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers static-assets config.
+  // Only files inside ./public are published to the website.
+  "name": "pcn-website",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
