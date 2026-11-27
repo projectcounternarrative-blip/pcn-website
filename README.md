@@ -36,5 +36,5 @@ Live: https://pcn-website.projectcounternarrative.workers.dev
 - Workshop programmes / dates
 - Donation amounts and impact lines
 - Bank details (account, IBAN)
-- Contact email and location
+- Contact email & phone — done (projectcounternarrative@gmail.com, +92 339 2011965)
 - Forms currently show a thank-you message only — connect to Formspree or a backend
