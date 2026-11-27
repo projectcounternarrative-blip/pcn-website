@@ -14,7 +14,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body class="no-js">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
@@ -39,25 +40,46 @@
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+        <div class="grain"></div>
+      </div>
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Est. 2026 · Pakistan</p>
-          <h1>Better questions make<br />better citizens.</h1>
+          <h1 class="hero-title">Better questions make <span class="nowrap">better <em class="accent-word">citizens.</em></span></h1>
           <p class="lead">
             Project Counter Narrative is an education initiative that builds critical thinking
             through <strong>independent research</strong>, <strong>hands-on workshops</strong>
             and <strong>community-funded learning</strong>.
           </p>
           <div class="hero-actions">
-            <a href="#workshops" class="btn">Join a workshop</a>
-            <a href="#donate" class="btn btn-outline">Support our work</a>
+            <a href="#workshops" class="btn magnetic"><span>Join a workshop</span></a>
+            <a href="#donate" class="btn btn-outline magnetic"><span>Support our work</span></a>
           </div>
         </div>
         <div class="hero-seal" aria-hidden="true">
-          <img src="assets/pcn-seal.png" alt="" width="420" height="420" />
+          <div class="seal-stage">
+            <svg class="seal-ring" viewBox="0 0 200 200">
+              <circle cx="100" cy="100" r="96" />
+            </svg>
+            <svg class="seal-orbit" viewBox="0 0 200 200">
+              <circle cx="100" cy="4" r="3" />
+            </svg>
+            <img src="assets/pcn-seal.png" alt="" width="420" height="420" />
+          </div>
         </div>
       </div>
+      <a href="#pillars-title" class="scroll-cue" aria-label="Scroll to content"><span></span></a>
     </section>
+
+    <!-- ============ THEMES TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Critical thinking</span><i>✦</i><span>Media literacy</span><i>✦</i><span>Independent research</span><i>✦</i><span>Constructive dialogue</span><i>✦</i><span>Teacher training</span><i>✦</i><span>Evidence first</span><i>✦</i>
+        <span>Critical thinking</span><i>✦</i><span>Media literacy</span><i>✦</i><span>Independent research</span><i>✦</i><span>Constructive dialogue</span><i>✦</i><span>Teacher training</span><i>✦</i><span>Evidence first</span><i>✦</i>
+      </div>
+    </div>
 
     <!-- ============ PILLARS ============ -->
     <section class="pillars" aria-labelledby="pillars-title">
@@ -65,7 +87,7 @@
         <h2 id="pillars-title" class="section-title center">What we do</h2>
         <p class="section-sub center">Three areas of work, one purpose: helping people think clearly and act well.</p>
         <div class="pillar-grid">
-          <article class="pillar">
+          <article class="pillar" data-tilt>
             <div class="pillar-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M9 7h7M9 11h5"/></svg>
             </div>
@@ -73,7 +95,7 @@
             <p>Evidence-based papers, briefs and explainers that examine the stories we are told — and offer well-sourced alternatives.</p>
             <a href="#research" class="text-link">Explore research →</a>
           </article>
-          <article class="pillar">
+          <article class="pillar" data-tilt>
             <div class="pillar-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
@@ -81,7 +103,7 @@
             <p>Interactive sessions for students, teachers and communities on critical thinking, media literacy and constructive dialogue.</p>
             <a href="#workshops" class="text-link">See workshops →</a>
           </article>
-          <article class="pillar">
+          <article class="pillar" data-tilt>
             <div class="pillar-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
             </div>
@@ -90,6 +112,13 @@
             <a href="#donate" class="text-link">Ways to give →</a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ QUOTE (fills in on scroll) ============ -->
+    <section class="statement" aria-label="Our belief">
+      <div class="container">
+        <p class="statement-text">Every society runs on stories. Some inform, others narrow our thinking. We help people tell the difference.</p>
       </div>
     </section>
 
@@ -173,7 +202,7 @@
             <div class="audience">
               <span>Students</span><span>Teachers</span><span>Universities</span><span>Community groups</span>
             </div>
-            <a href="#contact" class="btn">Book a workshop</a>
+            <a href="#contact" class="btn magnetic"><span>Book a workshop</span></a>
           </div>
           <!-- PLACEHOLDER: replace with real workshop programmes / dates -->
           <ol class="workshop-list">
@@ -315,6 +344,17 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <a href="#top" class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="track" cx="24" cy="24" r="21" />
+      <circle class="ring" cx="24" cy="24" r="21" />
+      <path d="M24 31V17M17 23l7-7 7 7" />
+    </svg>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
